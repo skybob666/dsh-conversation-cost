@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "对话费用",
+    "description": "在输入框下方状态行最右侧显示当前对话的估算费用，点击可查看按缓存命中、缓存未命中和输出拆分的明细与各模型费用。内置 DeepSeek 官方人民币列表价（deepseek-flash、deepseek-v4-pro），按请求开始时的北京时间区分高峰与空闲时段；其他 provider/model 可在插件配置中用 priceOverrides 补充单价。结果为估算，实际扣费以官方账单为准。"
+  }
+}

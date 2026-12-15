@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-labelledby="dsh-cost-icon-title">
+  <title id="dsh-cost-icon-title">Conversation cost</title>
+  <defs>
+    <linearGradient id="dsh-cost-coin" x1="7" y1="5" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2C14E"/>
+      <stop offset="1" stop-color="#D39422"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="13.5" fill="url(#dsh-cost-coin)"/>
+  <circle cx="18" cy="18" r="10.3" fill="none" stroke="#FFF0C9" stroke-opacity="0.72" stroke-width="1.5"/>
+  <path d="M12.6 11.9 18 17.4l5.4-5.5M18 17.4v8M13.6 19.2h8.8M13.6 22.1h8.8" fill="none" stroke="#5A3A09" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

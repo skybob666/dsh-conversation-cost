@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation cost",
+    "description": "Shows the estimated cost of the current conversation at the far right of the composer stats row. Click the reading for a per-token and per-model breakdown. Built-in DeepSeek official CNY list prices cover deepseek-flash and deepseek-v4-pro and distinguish peak and off-peak requests by Beijing start time; add priceOverrides in the plugin config to price other provider/model routes. This is an estimate, not the official bill."
+  }
+}
