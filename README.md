@@ -10,7 +10,7 @@
 
 ## 安装
 
-要求 DeepSeek Harness `^0.3.0-rc.2`。
+要求 DeepSeek Harness `^0.4.0-rc.1`。
 
 1. 下载或克隆本仓库。
 2. 在 DSH 的 Plugins 页通过本地插件入口选择本目录，并启用「对话费用」。
@@ -122,5 +122,9 @@ node scripts/verify-session-cost.mjs      # 可选：拿本机一份 DSH 会话�
 - [raphael-y7/dsh-desktop-statusbar](https://github.com/raphael-y7/dsh-desktop-statusbar) — 可配置的桌面统计行，包含费用估算
 
 本插件有意保持最小：**只在现有统计行最右侧加一个读数，点开才显示明细**；不替换原统计行、不新增页面、零构建、无第三方依赖。需要更完整的仪表盘或预算管理时，优先考虑上面的项目。
+
+## 更新记录
+
+- **1.0.1** — 适配 DeepSeek Harness `0.4.0-rc.1`：把 `engines.dsh` 从 `^0.3.0-rc.2` 更新为 `^0.4.0-rc.1`。已核对 0.3.0-rc.2 → 0.4.0-rc.1 升级说明，本插件使用的 `sessionProjections`、`conversation.composer.dock` 和 `useProjection` 接口未变。
 
 卸载/停用：Plugins 页停用「对话费用」或卸载 `dsh-conversation-cost`，会话投影、槽位条目、字典与样式会一起移除。

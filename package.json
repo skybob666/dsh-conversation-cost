@@ -1,6 +1,6 @@
 {
   "name": "dsh-conversation-cost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Shows the estimated cost of the current conversation at the right end of the composer stats row.",
   "license": "MIT",
@@ -43,7 +43,7 @@
     "docs"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {
